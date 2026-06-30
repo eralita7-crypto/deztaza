@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deztaza-kyrgyzstan.lovable.app/sitemap.xml
